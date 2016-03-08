@@ -1,0 +1,3 @@
+Welcome to the Program-Control-Panel wiki!
+
+The program control panel is a simple launcher program for all of the included programs. It will also handle resource creation and configuration, such as serial ports, TTS objects, AIs, robot arms, and more. The program control panel is the hub of all of my programs and makes it easy for any user or AI to connect to any program that implements the required static methods.
